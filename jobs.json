@@ -1,0 +1,82 @@
+[
+    {
+        "job_title": "Machine Learning Engineer",
+        "company_name": "NeuroVision AI",
+        "job_url": "https://neurovision.ai/careers/ml-engineer",
+        "job_description": "Build and deploy machine learning models for vision systems.",
+        "job_location": "Remote",
+        "job_posted_platform": "LinkedIn",
+        "id": 1,
+        "created_at": "2026-03-11T14:39:55.916964"
+    },
+    {
+        "job_title": "AI Research Engineer",
+        "company_name": "DeepCore Labs",
+        "job_url": "https://deepcorelabs.ai/jobs/ai-research-engineer",
+        "job_description": "Work on transformer models and reinforcement learning research.",
+        "job_location": "San Francisco, USA",
+        "job_posted_platform": "Company Website",
+        "id": 2,
+        "created_at": "2026-03-11T14:41:31.839106"
+    },
+    {
+        "job_title": "Senior Data Scientist",
+        "company_name": "QuantMind Analytics",
+        "job_url": "https://quantmind.ai/careers/data-scientist",
+        "job_description": "Analyze datasets and develop predictive ML models.",
+        "job_location": "Remote US",
+        "job_posted_platform": "Indeed",
+        "id": 3,
+        "created_at": "2026-03-11T14:41:44.479210"
+    },
+    {
+        "job_title": "Computer Vision Engineer",
+        "company_name": "VisionForge AI",
+        "job_url": "https://visionforge.ai/jobs/cv-engineer",
+        "job_description": "Develop real-time object detection and vision pipelines.",
+        "job_location": "Berlin, Germany",
+        "job_posted_platform": "LinkedIn",
+        "id": 4,
+        "created_at": "2026-03-11T14:42:03.766137"
+    },
+    {
+        "job_title": "NLP Engineer",
+        "company_name": "LinguaAI Systems",
+        "job_url": "https://linguaai.io/careers/nlp-engineer",
+        "job_description": "Build NLP pipelines using transformer-based models.",
+        "job_location": "Remote",
+        "job_posted_platform": "Glassdoor",
+        "id": 6,
+        "created_at": "2026-03-11T14:43:34.577864"
+    },
+    {
+        "job_title": "AI Platform Engineer",
+        "company_name": "NovaMind Technologies",
+        "job_url": "https://novamind.ai/careers/ai-platform-engineer",
+        "job_description": "Develop scalable infrastructure for deploying and monitoring machine learning models.",
+        "job_location": "Toronto, Canada",
+        "job_posted_platform": "LinkedIn",
+        "id": 7,
+        "created_at": "2026-03-12T09:23:26.136619"
+    },
+    {
+        "job_title": "AI Platform Engineer",
+        "company_name": "NovaMind Technologies",
+        "job_url": "https://novamind.ai/careers/ai-platform-engineer",
+        "job_description": "Develop scalable infrastructure for deploying and monitoring machine learning models.",
+        "job_location": "Toronto, Canada",
+        "job_posted_platform": "LinkedIn",
+        "id": 8,
+        "created_at": "2026-03-12T09:23:29.317044"
+    },
+    {
+        "job_title": "AI Engineer",
+        "company_name": "NovaMind Technologies",
+        "job_url": "https://novamind.ai/careers/ai-platform-engineer",
+        "job_description": "Develop scalable infrastructure for deploying and monitoring machine learning models.",
+        "job_location": "Remote WorldWide",
+        "job_posted_platform": "LinkedIn",
+        "id": 9,
+        "created_at": "2026-03-12T09:24:48.596880"
+    }
+]
